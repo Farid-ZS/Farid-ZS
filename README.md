@@ -1,16 +1,35 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**Farid-ZS/Farid-ZS** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=22&duration=2500&pause=100000&color=3FB950&center=true&vCenter=true&width=500&height=60&repeat=false&lines=FARID+ZAMUDIO">
+  <img alt="Farid Zamudio" src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=22&duration=2500&pause=100000&color=1A7F37&center=true&vCenter=true&width=500&height=60&repeat=false&lines=FARID+ZAMUDIO">
+</picture>
 
-Here are some ideas to get you started:
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=2500&pause=100000&color=8B949E&center=true&vCenter=true&width=600&height=40&repeat=false&lines=Estudiante+de+Ingenier%C3%ADa+de+Software">
+  <img alt="Estudiante de Ingeniería de Software" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=2500&pause=100000&color=57606A&center=true&vCenter=true&width=600&height=40&repeat=false&lines=Estudiante+de+Ingenier%C3%ADa+de+Software">
+</picture>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
+
+## Sobre mí
+
+Ingeniería de Software en la UNI.
+
+Contacto: [farid.zamudio.s@uni.pe](mailto:farid.zamudio.s@uni.pe) · [LinkedIn](https://linkedin.com/in/farid-paolo-zamudio-sanchez-8b5710310)
+
+## Stack
+
+**Uso con frecuencia**
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,py,js,git,mysql,postgres,docker&theme=dark">
+  <img alt="Stack frecuente" src="https://skillicons.dev/icons?i=java,py,js,git,mysql,postgres,docker&theme=light">
+</picture>
+
+**He explorado**
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cpp,cs,php,react&theme=dark">
+  <img alt="Stack explorado" src="https://skillicons.dev/icons?i=cpp,cs,php,react&theme=light">
+</picture>
