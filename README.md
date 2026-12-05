@@ -35,3 +35,12 @@ Contacto: [farid.zamudio.s@uni.pe](mailto:farid.zamudio.s@uni.pe) · [LinkedIn](
   <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cpp%2Ccs%2Cphp%2Creact&theme=dark">
   <img alt="Stack explorado" src="https://skillicons.dev/icons?i=cpp%2Ccs%2Cphp%2Creact&theme=light">
 </picture>
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Farid-ZS/Farid-ZS/output/github-contribution-grid-snake-dark.svg">
+  <img alt="Snake de contribuciones" src="https://raw.githubusercontent.com/Farid-ZS/Farid-ZS/output/github-contribution-grid-snake.svg">
+</picture>
+
+</div>
