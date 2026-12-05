@@ -23,13 +23,15 @@ Contacto: [farid.zamudio.s@uni.pe](mailto:farid.zamudio.s@uni.pe) · [LinkedIn](
 **Uso con frecuencia**
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,py,js,git,mysql,postgres,docker&theme=dark">
-  <img alt="Stack frecuente" src="https://skillicons.dev/icons?i=java,py,js,git,mysql,postgres,docker&theme=light">
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java%2Cpy%2Cjs%2Cgit%2Cmysql%2Cpostgres%2Cdocker&theme=dark">
+  <img alt="Stack frecuente" src="https://skillicons.dev/icons?i=java%2Cpy%2Cjs%2Cgit%2Cmysql%2Cpostgres%2Cdocker&theme=light">
 </picture>
+
+<br>
 
 **He explorado**
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cpp,cs,php,react&theme=dark">
-  <img alt="Stack explorado" src="https://skillicons.dev/icons?i=cpp,cs,php,react&theme=light">
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cpp%2Ccs%2Cphp%2Creact&theme=dark">
+  <img alt="Stack explorado" src="https://skillicons.dev/icons?i=cpp%2Ccs%2Cphp%2Creact&theme=light">
 </picture>
